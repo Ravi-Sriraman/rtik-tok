@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: rtik-tok
+
+  datasource:
+    password: password
+    username: postgres
+    url: jdbc:postgresql://localhost:5432/rtik
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+server:
+  port: 8080
+  address: 0.0.0.0
+
+app:
+  file:
+    upload-dir: ./uploads
+
+jwt:
+  private-key: MC4CAQAwBQYDK2VwBCIEIMBEHLDhvAzVsPhwv0AZ+wntRpFeVpL1im5qalp1dqwm
+  public-key: MCowBQYDK2VwAyEAQr3iS+AsywDsvnNXS3U9Knvu04fC4JCOKUq8Hk9GPAM=
+
